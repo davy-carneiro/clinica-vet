@@ -1,14 +1,9 @@
 #ifndef ANIMAL_H
 #define ANIMAL_H
 
-typedef struct{
-	int codigo;
-	char nome[50];
-	char especie[50];
-	char nomeDono[50];
-	int idade;
-	float peso;
-} Animal;
+typedef struct Animal Animal;
 
+ // função qie valida se a string esta vazia ou não
+int isBlank(char valor[]);
 
 #endif
