@@ -3,6 +3,12 @@
 
 #include "sistema.h"
 
+void limpar_buffer () {
+	int c;
+
+	while ((c = getchar()) != '\n' && c != EOF);
+}
+
 static int valida_opt_menu (int opt) {
         /* Verifica se esta no intervalo ou se eh um numero */
         if (opt < 1 || opt > MAX) {

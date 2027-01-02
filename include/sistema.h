@@ -3,6 +3,7 @@
 
 #define MAX 4
 
-void menu ();
+void limpar_buffer(void);
+void menu(void);
 
 #endif
