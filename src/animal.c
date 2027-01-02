@@ -20,3 +20,8 @@ int isBlank(char valor[]){
 
      return 0;
 }
+
+Animal *vetor(){
+
+
+}
