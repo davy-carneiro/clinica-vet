@@ -1,6 +1,8 @@
 #include <stdio.h>
 
+#include "sistema.h"
+
 int main(void) {
-	printf("Programa iniciado!\n");
+	menu();
 	return 0;
 }
